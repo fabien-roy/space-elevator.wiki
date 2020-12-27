@@ -55,3 +55,19 @@ Bob wants to buy a periodic access pass for a many dates. This pass allows Bob t
  - Dates for access pass
 
 Bob then expects to receive an access pass code, which will be used to access the elevator. This action creates a bill to Bob.
+
+#### Story 4 : Periodic access pass creation for a week
+
+Bob wants to buy a periodic access pass for a week. This pass allows Bob to enter and leave the space station using the elevator anytime they want within the given week. They enter the following information : 
+
+ - Week for access pass
+
+Bob then expects to receive an access pass code, which will be used to access the elevator. This action creates a bill to Bob.
+
+#### Story 5 : Periodic access pass creation for a month
+
+Bob wants to buy a periodic access pass for a month. This pass allows Bob to enter and leave the space station using the elevator anytime they want within the given month. They enter the following information : 
+
+ - Month for access pass
+
+Bob then expects to receive an access pass code, which will be used to access the elevator. This action creates a bill to Bob.
