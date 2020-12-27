@@ -35,4 +35,3 @@ Bob wants to buy a one-time use access pass. This pass allows Bob to enter and l
  - Specify this is a one-time use access pass
 
 Bob then excepts to receive an access pass code, which will be used to access
- - 
