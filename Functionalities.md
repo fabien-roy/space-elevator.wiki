@@ -1,6 +1,7 @@
  - User creation
  - One-time use passes
  - Period passes with categories
+ - Usage of passes to access the elevator
  - Transactions and bills
  - Reporting of events
  - Authentication on sensible routes
