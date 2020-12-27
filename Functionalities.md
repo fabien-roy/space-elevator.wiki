@@ -1,0 +1,6 @@
+ - User creation
+ - One-time use passes
+ - Period passes with categories
+ - Transactions and bills
+ - Reporting of events
+ - Authentication on sensible routes
