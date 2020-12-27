@@ -13,6 +13,7 @@ Please refer to the functionalities as stories and personas are their continuati
 ### Alice - Administrator of the elevator
 
  - Wants to create reports of user creation
+ - Wants to create reports of access pass creation
  - Wants to create reports of bill payments
  - Wants to create reports of elevator usage
  - Wants nobody else to access reports creation
@@ -72,14 +73,44 @@ Bob wants to buy a periodic access pass for a month. This pass allows Bob to ent
 
 Bob then expects to receive an access pass code, which will be used to access the elevator. This action creates a bill to Bob.
 
+#### Story 6 : Listing access passes
+
+TODO
+
 ### Adventure 3 : Elevator access
+
+#### Story 1 : Going up
+
+TODO
+
+#### Story 2 : Going down
 
 TODO
 
 ### Adventure 4 : Bill payment
 
+#### Story 1 : Paying a bill
+
+TODO
+
+#### Story 2 : Listing bills
+
 TODO
 
 ### Adventure 5 : Event reporting
+
+#### Story 1 : User creation reporting
+
+TODO
+
+#### Story 2 : Access pass creation reporting
+
+TODO
+
+#### Story 3 : Bill payment reporting
+
+TODO
+
+#### Story 4 : Elevator usage reporting
 
 TODO
