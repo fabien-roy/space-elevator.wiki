@@ -75,7 +75,7 @@ Bob then expects to receive an access pass code, which will be used to access th
 
 #### Story 6 : Listing access passes
 
-TODO
+Bob wants to know which access passe they own. Access passes that are not available anymore must be at the end. Other access passes must be ordered by date (earliest not-passed date for many dates and start date for week and month).
 
 ### Adventure 3 : Elevator access
 
