@@ -71,3 +71,15 @@ Bob wants to buy a periodic access pass for a month. This pass allows Bob to ent
  - Month for access pass
 
 Bob then expects to receive an access pass code, which will be used to access the elevator. This action creates a bill to Bob.
+
+### Adventure 3 : Elevator access
+
+TODO
+
+### Adventure 4 : Bill payment
+
+TODO
+
+### Adventure 5 : Event reporting
+
+TODO
