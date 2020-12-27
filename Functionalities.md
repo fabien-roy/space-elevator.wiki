@@ -1,6 +1,6 @@
  - User creation
  - One-time use passes
- - Period passes (day, number of days, week or month)
+ - Period passes (dates, week or month)
  - Usage of passes to access the elevator
  - Transactions and bills
  - Reporting of events
