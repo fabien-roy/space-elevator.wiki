@@ -19,4 +19,20 @@ Please refer to the functionalities as stories and personas are their continuati
 
 ## Stories
 
-### Story 1 : TODO
+### Story 1 : User creation
+
+Bob wants to create a user. They enter the following information : 
+
+ - Email address
+ - Full name
+ - Height in centimers
+ - Weight in grams
+
+### Story 2 : One-time access pass creation
+
+Bob wants to buy a one-time use access pass. This pass allows Bob to enter and leave the space station using the elevator. To create this pass they need to : 
+
+ - Specify this is a one-time use access pass
+
+Bob then excepts to receive an access pass code, which will be used to access
+ - 
