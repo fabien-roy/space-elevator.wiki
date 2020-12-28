@@ -93,11 +93,11 @@ Of course, Bob can only descend if they are up in the station.
 
 #### Story 1 : Paying a bill
 
-TODO
+Bob wants (?) to pay their bill. To do so, they only enter the bill number. They only need to enter the amount to pay.
 
 #### Story 2 : Listing bills
 
-TODO
+Bob wants to list their bills. Bills must be ordered by date. Paid bills are placed at the bottom.
 
 ### Adventure 5 : Event reporting
 
