@@ -103,51 +103,46 @@ Bob wants to list their bills. Bills must be ordered by date. Paid bills are pla
 
 Annie wants to report events happening in the app. For this, they want to use a scope-period-metric-dimension style reporting.
 
+All reports can be displayed as : 
+
+ - Grouped by day, week, month, quarter or year
+ - Aggregated by maximum, minimum, average and median
+
 #### Story 1 : User creation reporting
 
 Annie wants a report of user creation by date. This can be displayed as : 
 
- - Grouped by day, week, month, quarter or year
  - Dimensioned by if they have a bill or not
  - Dimensioned by if a bill has payment or not
  - Dimensioned by if a bill was fully paid or not
- - Aggregated by maximum, minimum, average and median
 
 #### Story 2 : Access pass creation reporting
 
 Annie wants a report of access pass creation by date. This can be displayed as : 
 
- - Grouped by day, week, month, quarter or year
  - Dimensioned by period type
  - Dimensioned by if a bill has payment or not
  - Dimensioned by if a bill was fully paid or not
- - Aggregated by maximum, minimum, average and median
 
 #### Story 3 : Bill creation reporting
 
 Annie wants a report of bill creation by date. This can be displayed as : 
 
- - Grouped by day, week, month, quarter or year
  - Dimensioned by if bill code (reason)
  - Dimensioned by if bill has payments or not
  - Dimensioned by if bill is fully paid or not
- - Aggregated by maximum, minimum, average and median
 
 #### Story 4 : Bill payment reporting
 
 Annie wants a report of bill payment by date. This can be displayed as : 
 
- - Grouped by day, week, month, quarter or year
  - Dimensioned by if bill has payments or not
  - Dimensioned by if bill is fully paid or not
- - Aggregated by maximum, minimum, average and median
 
 #### Story 5 : Elevator usage reporting
 
 Annie wants a report of elevator usage by date. This can be displayed as : 
 
- - Elevator going up, elevator going down or both
  - Grouped by day, week, month, quarter or year
  - Dimensioned by if bill has payments or not
  - Dimensioned by if bill is fully paid or not
- - Aggregated by maximum, minimum, average and median
