@@ -1,4 +1,4 @@
-# Stories and personas
+# Personas and stories
 
 Please refer to the functionalities as stories and personas are their continuation.
 
