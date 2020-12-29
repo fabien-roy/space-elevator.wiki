@@ -79,6 +79,8 @@ Bob wants to know which access passe they own. Access passes that are not availa
 
 ### Adventure 3 : Elevator access
 
+#### Story 1 : Going up
+
 Bob wants to use their access pass to ascend. They enter only the access pass code.
 
 Of course, Bob can only ascend if they are on Earth.
