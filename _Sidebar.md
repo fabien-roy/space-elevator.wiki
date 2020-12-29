@@ -4,4 +4,4 @@
 
 [Functionalities](Functionalities)
 
-[Stories and personas](Stories-and-personas)
+[Personas and stories](Personas-and-stories)
