@@ -145,6 +145,5 @@ Annie wants a report of bill payment by date. This can be displayed as :
 
 Annie wants a report of elevator usage by date. This can be displayed as : 
 
- - Grouped by day, week, month, quarter or year
  - Dimensioned by if bill has payments or not
  - Dimensioned by if bill is fully paid or not
