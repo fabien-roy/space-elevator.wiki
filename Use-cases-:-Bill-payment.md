@@ -98,9 +98,46 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
 </pre>
     </td>
   </tr>
+  <tr>
+    <td></td>
+    <td>2b</td>
+    <td>
+      Non existent bill number for account. The following is returned : 
+<pre lang=json>
+{
+  "error": "BILL_NOT_FOUND",
+  "description": "Bill with number {{number}} not found for account with ID {{accountId}}"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3c</td>
+    <td>
+      Missing or non-positive amount to pay. The following is returned : 
+<pre lang=json>
+{
+  "error": "NON_POSITIVE_AMOUNT_TO_PAY",
+  "description": "Amount to pay must be a positive number"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3d</td>
+    <td>
+      Amount to pay exceeds amount due. The following is returned : 
+<pre lang=json>
+{
+  "error": "AMOUNT_DUE_EXCEEDED",
+  "description": "Amount to pay ({{amountToPay}}) exceeds amount due ({{amountDue}})"
+}
+</pre>
+    </td>
+  </tr>
 </table>
-
-TODO : Other extensions
 
 ## Bills listing
 
