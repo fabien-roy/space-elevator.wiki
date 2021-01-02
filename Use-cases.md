@@ -72,7 +72,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
     <td>Extensions</td>
     <td>1a</td>
     <td>
-      Invalid email format. The following message is returned : 
+      Missing or invalid email format. The following is returned : 
 <pre lang=json>
 {
   "error": "INVALID_EMAIL_FORMAT",
@@ -85,11 +85,37 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
     <td></td>
     <td>1b</td>
     <td>
-      Empty or bad format for full name. The following message is returned : 
+      Missing, empty or bad type for full name. The following is returned : 
 <pre lang=json>
 {
   "error": "INVALID_FULL_NAME",
   "description": "Full name must be a non-empty string"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>1c</td>
+    <td>
+      Missing or non-positive weight. The following is returned : 
+<pre lang=json>
+{
+  "error": "NON_POSITIVE_WEIGHT",
+  "description": "Weight (in kilograms) must be a positive number"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>1d</td>
+    <td>
+      Missing or non-positive height. The following is returned : 
+<pre lang=json>
+{
+  "error": "NON_POSITIVE_HEIGHT",
+  "description": "Height (in centimeters) must be a positive number"
 }
 </pre>
     </td>
