@@ -47,6 +47,8 @@ TODO
   {
     "number": integer,
     "reason": string,
+    "description": string,
+    "dateTime": string,
     "amountDue": number,
     "amountPaid": number,
     "amountTotal": number
@@ -58,14 +60,18 @@ TODO
 [
   {
     "number": 42,
-    "reason": "ACCESS_PASS",
+    "reason": "ACCESS_PASS_CREATION",
+    "description": "Creation of access pass PASS-123456",
+    "dateTime": "2021-04-04 12:00:00",
     "amountDue": 80.00,
     "amountPaid": 20.00,
     "amountTotal": 100.00
   },
   {
     "number": 53,
-    "reason": "ACCESS_PASS",
+    "reason": "ACCESS_PASS_CREATION",
+    "description": "Creation of access pass PASS-234567",
+    "dateTime": "2021-05-12 08:30:12",
     "amountDue": 50.00,
     "amountPaid": 0.00,
     "amountTotal": 50.00
