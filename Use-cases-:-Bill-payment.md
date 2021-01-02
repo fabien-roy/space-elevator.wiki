@@ -8,4 +8,83 @@ TODO
 
 ## Bills listing
 
-TODO
+<table>
+  <tr>
+    <th colspan=3>Bills listing</th>
+  <tr>
+    <td>Description</td>
+    <td colspan=2>A user wants to list their bills</td>
+  </tr>
+  <tr>
+    <td>Actors</td>
+    <td colspan=2>Elevator users</td>
+  </tr>
+  <tr>
+    <td>Pre-condition</td>
+    <td colspan=2>The account must be created</td>
+  </tr>
+  <tr>
+    <td>Post-condition</td>
+    <td colspan=2></td>
+  </tr>
+  <tr>
+    <th>Main Scenarios</th>
+    <th>Serial No</th>
+    <th>Steps</th>
+  <tr>
+  <tr>
+    <td>Actors/Users</td>
+    <td>1</td>
+    <td>Enter account ID</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>2</td>
+    <td>
+      Respond bills for given account ID
+<pre lang=json>
+[
+  {
+    "number": integer,
+    "reason": string,
+    "amountDue": number,
+    "amountPaid": number,
+    "amountTotal": number
+  }
+]
+</pre>
+      Example : 
+<pre lang=json>
+[
+  {
+    "number": 42,
+    "reason": "ACCESS_PASS",
+    "amountDue": 80.00,
+    "amountPaid": 20.00,
+    "amountTotal": 100.00
+  },
+  {
+    "number": 53,
+    "reason": "ACCESS_PASS",
+    "amountDue": 50.00,
+    "amountPaid": 0.00,
+    "amountTotal": 50.00
+  }
+]
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td>Extensions</td>
+    <td>1a</td>
+    <td>
+      Non existent account ID. The following is returned : 
+<pre lang=json>
+{
+  "error": "ACCOUNT_NOT_FOUND",
+  "description": "Account with ID {{accountId}} not found"
+}
+</pre>
+    </td>
+  </tr>
+</table>
