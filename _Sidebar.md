@@ -8,4 +8,4 @@
 
 Use-cases
 
- - [User creation](Use-cases-:-User-creation)
+ - [User creation](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-User-creation)
