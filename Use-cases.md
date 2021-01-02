@@ -68,4 +68,19 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
       Respond newly created account id as a location header.
     </td>
   </tr>
+  <tr>
+    <td>Extensions</td>
+    <td>1a</td>
+    <td>
+      Invalid email format.
+
+      The following message is returned : 
+<pre lang=json>
+{
+  "error": "INVALID_EMAIL_FORMAT",
+  "description": "Email must be of a valid format, such as email@domain.com"
+}
+</pre>
+    </td>
+  </tr>
 </table>
