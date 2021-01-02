@@ -33,7 +33,7 @@ Bob wants to create a user. They enter the following information :
 
 ### Adventure 2 : Access pass creation
 
-#### Story 1 : One-time access pass creation
+#### Story 1 : One-time use access pass creation
 
 Bob wants to buy a one-time use access pass. This pass allows Bob to enter and leave the space station using the elevator. To create this pass they need to : 
 
