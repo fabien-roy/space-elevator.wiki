@@ -55,16 +55,12 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   <tr>
     <td></td>
     <td>2</td>
-    <td>
-      Validate email does not already exist
-    </td>
+    <td>Validate email does not already exist</td>
   </tr>
   <tr>
     <td></td>
     <td>3</td>
-    <td>
-      Respond newly created account id as a location header.
-    </td>
+    <td>Respond newly created account id as a location header.</td>
   </tr>
   <tr>
     <td>Extensions</td>
