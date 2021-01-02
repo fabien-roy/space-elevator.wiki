@@ -120,4 +120,17 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
 </pre>
     </td>
   </tr>
+  <tr>
+    <td></td>
+    <td>2e</td>
+    <td>
+      Already existing email. The following is returned : 
+<pre lang=json>
+{
+  "error": "ALREADY_EXISTING_EMAIL",
+  "description": "This email already exists in the system : please choose another one or use the associated account ID"
+}
+</pre>
+    </td>
+  </tr>
 </table>
