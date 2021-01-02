@@ -29,7 +29,7 @@ Bob wants to create a user. They enter the following information :
  - Email address
  - Full name
  - Height in centimers
- - Weight in grams
+ - Weight in kilograms
 
 ### Adventure 2 : Access pass creation
 
