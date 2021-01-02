@@ -131,7 +131,7 @@ Annie wants a report of access pass creation by date. This can be displayed as :
 
 Annie wants a report of bill creation by date. This can be displayed as : 
 
- - Dimensioned by if bill code (reason)
+ - Dimensioned by bill reason
  - Dimensioned by if bill has payments or not
  - Dimensioned by if bill is fully paid or not
 
