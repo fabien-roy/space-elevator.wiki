@@ -107,8 +107,8 @@ Annie wants to report events happening in the app. For this, they want to use a 
 
 All reports can be displayed as : 
 
- - Scoped by month or year
- - Grouped by day, week, month, quarter or year
+ - For a period of given year or month
+ - Scoped daily, weekly, monthly, quarterly or yearly
  - Aggregated by maximum, minimum, average and median
 
 #### Story 1 : User creation reporting
