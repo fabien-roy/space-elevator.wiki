@@ -134,3 +134,91 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
     </td>
   </tr>
 </table>
+
+## Access pass creation
+
+### One-time use access pass creation
+
+<table>
+  <tr>
+    <th colspan=3>One-time use access pass creation</th>
+  <tr>
+    <td>Description</td>
+    <td colspan=2>A user creates a one-time use access pass to use the elevator</td>
+  </tr>
+  <tr>
+    <td>Actors</td>
+    <td colspan=2>Elevator users</td>
+  </tr>
+  <tr>
+    <td>Pre-condition</td>
+    <td colspan=2>The account must be created</td>
+  </tr>
+  <tr>
+    <td>Post-condition</td>
+    <td colspan=2>After a successful access pass creation, an email is sent to the user containing their access pass code.</td>
+  </tr>
+  <tr>
+    <th>Main Scenarios</th>
+    <th>Serial No</th>
+    <th>Steps</th>
+  <tr>
+  <tr>
+    <td>Actors/Users</td>
+    <td>1</td>
+    <td>
+      Enter account ID
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>2</td>
+    <td>
+      Enter period type : 
+<pre lang=json>
+{
+  "periodType": string
+}
+</pre>
+      Example : 
+<pre lang=json>
+{
+  "periodType": "oneTimeUse"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3</td>
+    <td>
+      Respond newly created access pass code as a location header.
+    </td>
+  </tr>
+  <tr>
+    <td>Extensions</td>
+    <td>1a</td>
+    <td>
+      Non existent account ID. The following is returned : 
+<pre lang=json>
+{
+  "error": "NOT_FOUND_ACCOUNT",
+  "description": "Account for given account Id not found"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>2b</td>
+    <td>
+      Bad value for period type. The following is returned : 
+<pre lang=json>
+{
+  "error": "INVALID_PERIOD_TYPE",
+  "description": "Period type must be one of : oneTimeUse, dates, week or month"
+}
+</pre>
+    </td>
+  </tr>
+</table>
