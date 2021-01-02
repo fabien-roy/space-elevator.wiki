@@ -553,7 +553,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
 <pre lang=json>
 [
   {
-    "code": string
+    "code": string,
     "periodType": string,
     "dates": array of strings (optional),
     "week": integer (optional),
