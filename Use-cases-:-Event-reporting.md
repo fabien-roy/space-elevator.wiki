@@ -125,9 +125,124 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
 </pre>
     </td>
   </tr>
+  <tr>
+    <td></td>
+    <td>2b</td>
+    <td>
+      No metric is provided. The following is returned : 
+<pre lang=json>
+{
+  "error": "EMPTY_METRICS",
+  "description": "Metrics array must not be empty"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>2c</td>
+    <td>
+      An invalid metric is provided. The following is returned : 
+<pre lang=json>
+{
+  "error": "INVALID_METRIC",
+  "description": "Metric must be one of {{availableMetrics}}"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3d</td>
+    <td>
+      An invalid dimension is provided. The following is returned : 
+<pre lang=json>
+{
+  "error": "INVALID_DIMENSION",
+  "description": "Dimension must be one of {{availableDimensions}}"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>4e</td>
+    <td>
+      No year is provided for period data. The following is returned : 
+<pre lang=json>
+{
+  "error": "MISSING_YEAR",
+  "description": "A year is required for period data"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>4f</td>
+    <td>
+      Invalid year. The following is returned : 
+<pre lang=json>
+{
+  "error": "INVALID_YEAR",
+  "description": "Invalid year number"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>5g</td>
+    <td>
+      Bad value for month. The following is returned : 
+<pre lang=json>
+{
+  "error": "INVALID_MONTH",
+  "description": "Month should be one of {{availableMonths}}"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>6h</td>
+    <td>
+      No scope is provided. The following is returned : 
+<pre lang=json>
+{
+  "error": "MISSING_SCOPE",
+  "description": "A scope is required for event reporting"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>6i</td>
+    <td>
+      Bad value for scope. The following is returned : 
+<pre lang=json>
+{
+  "error": "INVALID_SCOPE",
+  "description": "Scope should be one of {{availableScopes}}"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>7j</td>
+    <td>
+      An invalid aggregation type is provided. The following is returned : 
+<pre lang=json>
+{
+  "error": "INVALID_AGGREGATION",
+  "description": "Aggregation should be one of {{availableAggregations}}"
+}
+</pre>
+    </td>
+  </tr>
 </table>
-
-TODO : Add extensions
 
 ## Access pass creation reporting
 

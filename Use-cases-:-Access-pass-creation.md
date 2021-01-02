@@ -468,7 +468,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
 <pre lang=json>
 {
   "error": "INVALID_MONTH",
-  "description": "Month should be one of : {{monthList}}"
+  "description": "Month should be one of {{availableMonths}}"
 }
 </pre>
     </td>
