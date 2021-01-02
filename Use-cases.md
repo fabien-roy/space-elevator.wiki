@@ -156,7 +156,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   </tr>
   <tr>
     <td>Post-condition</td>
-    <td colspan=2>After a successful access pass creation, an email is sent to the user containing their access pass code.</td>
+    <td colspan=2>After a successful access pass creation, an email is sent to the user containing their access pass code. Also, an associated bill is added to the account.</td>
   </tr>
   <tr>
     <th>Main Scenarios</th>
@@ -203,7 +203,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
 <pre lang=json>
 {
   "error": "NOT_FOUND_ACCOUNT",
-  "description": "Account for given account Id not found"
+  "description": "Account for given account ID not found"
 }
 </pre>
     </td>
@@ -217,6 +217,156 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
 {
   "error": "INVALID_PERIOD_TYPE",
   "description": "Period type must be one of : oneTimeUse, dates, week or month"
+}
+</pre>
+    </td>
+  </tr>
+</table>
+
+### Dates access pass creation
+
+<table>
+  <tr>
+    <th colspan=3>Dates access pass creation</th>
+  <tr>
+    <td>Description</td>
+    <td colspan=2>A user creates an access pass for given dates to use the elevator</td>
+  </tr>
+  <tr>
+    <td>Actors</td>
+    <td colspan=2>Elevator users</td>
+  </tr>
+  <tr>
+    <td>Pre-condition</td>
+    <td colspan=2>The account must be created</td>
+  </tr>
+  <tr>
+    <td>Post-condition</td>
+    <td colspan=2>After a successful access pass creation, an email is sent to the user containing their access pass code. Also, an associated bill is added to the account.</td>
+  </tr>
+  <tr>
+    <th>Main Scenarios</th>
+    <th>Serial No</th>
+    <th>Steps</th>
+  <tr>
+  <tr>
+    <td>Actors/Users</td>
+    <td>1</td>
+    <td>
+      Enter account ID
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>2</td>
+    <td>
+      Enter period type and dates : 
+<pre lang=json>
+{
+  "periodType": string,
+  "dates": array of strings
+}
+</pre>
+      Example : 
+<pre lang=json>
+{
+  "periodType": "dates",
+  "dates": [
+    "2021-12-01",
+    "2021-12-02",
+  ]
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3</td>
+    <td>
+      Validate the user do not already have an access pass for given dates
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>4</td>
+    <td>
+      Respond newly created access pass code as a location header.
+    </td>
+  </tr>
+  <tr>
+    <td>Extensions</td>
+    <td>1a</td>
+    <td>
+      Non existent account ID. The following is returned : 
+<pre lang=json>
+{
+  "error": "NOT_FOUND_ACCOUNT",
+  "description": "Account for given account ID not found"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>2b</td>
+    <td>
+      Bad value for period type. The following is returned : 
+<pre lang=json>
+{
+  "error": "INVALID_PERIOD_TYPE",
+  "description": "Period type must be one of : oneTimeUse, dates, week or month"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>2c</td>
+    <td>
+      Empty array for dates. The following is returned : 
+<pre lang=json>
+{
+  "error": "EMPTY_DATES",
+  "description": "Dates array must not be empty"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>2d</td>
+    <td>
+       Repeated dates in array. The following is returned : 
+<pre lang=json>
+{
+  "error": "REPEATED_DATES",
+  "description": "Dates in array must not be unique"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>2e</td>
+    <td>
+       Invalid date format. The following is returned : 
+<pre lang=json>
+{
+  "error": "INVALID_DATE_FORMAT",
+  "description": "Date must be of format yyyy-MM-dd, such as 2021-12-01"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3f</td>
+    <td>
+       An access pass associated to the account already covers one of the given dates. The following is returned : 
+<pre lang=json>
+{
+  "error": "PERIOD_ALREADY_COVERED",
+  "description": "Access pass {{accessPassCode}} already covers the given period"
 }
 </pre>
     </td>
