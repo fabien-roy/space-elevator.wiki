@@ -139,12 +139,10 @@ Annie wants a report of bill creation by date. This can be displayed as :
 
 Annie wants a report of bill payment by date. This can be displayed as : 
 
- - Dimensioned by if bill has payments or not
  - Dimensioned by if bill is fully paid or not
 
 #### Story 5 : Elevator usage reporting
 
 Annie wants a report of elevator usage by date. This can be displayed as : 
 
- - Dimensioned by if bill has payments or not
- - Dimensioned by if bill is fully paid or not
+ - Dimensioned by if usage is for going up or down
