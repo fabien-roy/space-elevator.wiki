@@ -8,6 +8,6 @@
 
 Use-cases
 
- - [User creation](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-User-creation)
+ - [User creation](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases:-:User-creation)
  - [Access pass creation](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-Access-pass-creation)
  - [Elevator access](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-Elevator-access)
