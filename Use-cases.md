@@ -72,13 +72,24 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
     <td>Extensions</td>
     <td>1a</td>
     <td>
-      Invalid email format.
-
-      The following message is returned : 
+      Invalid email format. The following message is returned : 
 <pre lang=json>
 {
   "error": "INVALID_EMAIL_FORMAT",
   "description": "Email must be of a valid format, such as email@domain.com"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>1b</td>
+    <td>
+      Empty or bad format for full name. The following message is returned : 
+<pre lang=json>
+{
+  "error": "INVALID_FULL_NAME",
+  "description": "Full name must be a non-empty string"
 }
 </pre>
     </td>
