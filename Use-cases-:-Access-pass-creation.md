@@ -549,7 +549,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
     <td></td>
     <td>2</td>
     <td>
-      Respond access passes for given account ID
+      Respond access passes for given account ID : 
 <pre lang=json>
 [
   {
