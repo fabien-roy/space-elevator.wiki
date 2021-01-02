@@ -31,9 +31,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   <tr>
     <td>Actors/Users</td>
     <td>1</td>
-    <td>
-      Enter account ID
-    </td>
+    <td>Enter account ID</td>
   </tr>
   <tr>
     <td></td>
@@ -56,9 +54,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   <tr>
     <td></td>
     <td>3</td>
-    <td>
-      Respond newly created access pass code as a location header.
-    </td>
+    <td>Respond newly created access pass code as a location header.</td>
   </tr>
   <tr>
     <td>Extensions</td>
@@ -68,7 +64,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
 <pre lang=json>
 {
   "error": "ACCOUNT_NOT_FOUND",
-  "description": "Account for given account ID not found"
+  "description": "Account with ID {{accountId}} not found"
 }
 </pre>
     </td>
@@ -117,9 +113,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   <tr>
     <td>Actors/Users</td>
     <td>1</td>
-    <td>
-      Enter account ID
-    </td>
+    <td>Enter account ID</td>
   </tr>
   <tr>
     <td></td>
@@ -147,16 +141,12 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   <tr>
     <td></td>
     <td>3</td>
-    <td>
-      Validate the user do not already have an access pass for given dates (with dates, week or month access passes)
-    </td>
+    <td>Validate the user do not already have an access pass for given dates (with dates, week or month access passes)</td>
   </tr>
   <tr>
     <td></td>
     <td>4</td>
-    <td>
-      Respond newly created access pass code as a location header.
-    </td>
+    <td>Respond newly created access pass code as a location header.</td>
   </tr>
   <tr>
     <td>Extensions</td>
@@ -166,7 +156,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
 <pre lang=json>
 {
   "error": "ACCOUNT_NOT_FOUND",
-  "description": "Account for given account ID not found"
+  "description": "Account with ID {{accountId}} not found"
 }
 </pre>
     </td>
@@ -280,9 +270,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   <tr>
     <td>Actors/Users</td>
     <td>1</td>
-    <td>
-      Enter account ID
-    </td>
+    <td>Enter account ID</td>
   </tr>
   <tr>
     <td></td>
@@ -309,16 +297,12 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   <tr>
     <td></td>
     <td>3</td>
-    <td>
-      Validate the user do not already have an access pass for given week (with week or month access passes)
-    </td>
+    <td>Validate the user do not already have an access pass for given week (with week or month access passes)</td>
   </tr>
   <tr>
     <td></td>
     <td>4</td>
-    <td>
-      Respond newly created access pass code as a location header.
-    </td>
+    <td>Respond newly created access pass code as a location header.</td>
   </tr>
   <tr>
     <td>Extensions</td>
@@ -328,7 +312,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
 <pre lang=json>
 {
   "error": "ACCOUNT_NOT_FOUND",
-  "description": "Account for given account ID not found"
+  "description": "Account with ID {{accountId}} not found"
 }
 </pre>
     </td>
@@ -416,9 +400,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   <tr>
     <td>Actors/Users</td>
     <td>1</td>
-    <td>
-      Enter account ID
-    </td>
+    <td>Enter account ID</td>
   </tr>
   <tr>
     <td></td>
@@ -445,16 +427,12 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   <tr>
     <td></td>
     <td>3</td>
-    <td>
-      Validate the user do not already have an access pass for given week (with month access passes)
-    </td>
+    <td>Validate the user do not already have an access pass for given week (with month access passes)</td>
   </tr>
   <tr>
     <td></td>
     <td>4</td>
-    <td>
-      Respond newly created access pass code as a location header.
-    </td>
+    <td>Respond newly created access pass code as a location header.</td>
   </tr>
   <tr>
     <td>Extensions</td>
@@ -464,7 +442,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
 <pre lang=json>
 {
   "error": "ACCOUNT_NOT_FOUND",
-  "description": "Account for given account ID not found"
+  "description": "Account with ID {{accountId}} not found"
 }
 </pre>
     </td>
@@ -535,3 +513,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
     </td>
   </tr>
 </table>
+
+## Access passes listing
+
+TODO
