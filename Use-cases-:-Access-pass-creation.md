@@ -67,7 +67,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
       Non existent account ID. The following is returned : 
 <pre lang=json>
 {
-  "error": "NOT_FOUND_ACCOUNT",
+  "error": "ACCOUNT_NOT_FOUND",
   "description": "Account for given account ID not found"
 }
 </pre>
@@ -165,7 +165,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
       Non existent account ID. The following is returned : 
 <pre lang=json>
 {
-  "error": "NOT_FOUND_ACCOUNT",
+  "error": "ACCOUNT_NOT_FOUND",
   "description": "Account for given account ID not found"
 }
 </pre>
@@ -327,7 +327,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
       Non existent account ID. The following is returned : 
 <pre lang=json>
 {
-  "error": "NOT_FOUND_ACCOUNT",
+  "error": "ACCOUNT_NOT_FOUND",
   "description": "Account for given account ID not found"
 }
 </pre>
@@ -377,6 +377,155 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
     <td>3e</td>
     <td>
        An access pass associated to the account already covers one of the given week. The following is returned : 
+<pre lang=json>
+{
+  "error": "PERIOD_ALREADY_COVERED",
+  "description": "Access pass {{accessPassCode}} already covers the given period"
+}
+</pre>
+    </td>
+  </tr>
+</table>
+
+## Month access pass creation
+
+<table>
+  <tr>
+    <th colspan=3>Month access pass creation</th>
+  <tr>
+    <td>Description</td>
+    <td colspan=2>A user creates an access pass for given month to use the elevator</td>
+  </tr>
+  <tr>
+    <td>Actors</td>
+    <td colspan=2>Elevator users</td>
+  </tr>
+  <tr>
+    <td>Pre-condition</td>
+    <td colspan=2>The account must be created</td>
+  </tr>
+  <tr>
+    <td>Post-condition</td>
+    <td colspan=2>After a successful access pass creation, an email is sent to the user containing their access pass code. Also, an associated bill is added to the account.</td>
+  </tr>
+  <tr>
+    <th>Main Scenarios</th>
+    <th>Serial No</th>
+    <th>Steps</th>
+  <tr>
+  <tr>
+    <td>Actors/Users</td>
+    <td>1</td>
+    <td>
+      Enter account ID
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>2</td>
+    <td>
+      Enter period type, month and year : 
+<pre lang=json>
+{
+  "periodType": string,
+  "month": string,
+  "year": integer
+}
+</pre>
+      Example : 
+<pre lang=json>
+{
+  "periodType": "month",
+  "month": "july",
+  "year": 2021
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3</td>
+    <td>
+      Validate the user do not already have an access pass for given week (with month access passes)
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>4</td>
+    <td>
+      Respond newly created access pass code as a location header.
+    </td>
+  </tr>
+  <tr>
+    <td>Extensions</td>
+    <td>1a</td>
+    <td>
+      Non existent account ID. The following is returned : 
+<pre lang=json>
+{
+  "error": "ACCOUNT_NOT_FOUND",
+  "description": "Account for given account ID not found"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>2b</td>
+    <td>
+      Bad value for period type. The following is returned : 
+<pre lang=json>
+{
+  "error": "INVALID_PERIOD_TYPE",
+  "description": "Period type must be one of : oneTimeUse, dates, week or month"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>2c</td>
+    <td>
+      Bad value for month. The following is returned : 
+<pre lang=json>
+{
+  "error": "INVALID_MONTH",
+  "description": "Month should be one of : {{monthList}}"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>2d</td>
+    <td>
+      Invalid year. The following is returned : 
+<pre lang=json>
+{
+  "error": "INVALID_YEAR",
+  "description": "Invalid year number"
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>2e</td>
+    <td>
+      Month is in the past. The following is returned : 
+<pre lang=json>
+{
+  "error": "MONTH_IN_THE_PAST",
+  "description": "Month must not be in the past."
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3f</td>
+    <td>
+       An access pass associated to the account already covers one of the given month. The following is returned : 
 <pre lang=json>
 {
   "error": "PERIOD_ALREADY_COVERED",
