@@ -107,6 +107,7 @@ Annie wants to report events happening in the app. For this, they want to use a 
 
 All reports can be displayed as : 
 
+ - Scoped by month or year
  - Grouped by day, week, month, quarter or year
  - Aggregated by maximum, minimum, average and median
 
