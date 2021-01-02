@@ -23,11 +23,49 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   </tr>
   <tr>
     <td>Post-condition</td>
-    <td colspan=2>After a successful user creation, an email is sent to the user containing their account id. This account id is also responded back as a location header.</td>
+    <td colspan=2>After a successful user creation, an email is sent to the user containing their account id.</td>
   </tr>
   <tr>
     <th>Main Scenarios</th>
     <th>Serial No</th>
     <th>Steps</th>
   <tr>
+  <tr>
+    <td>Actors/Users</td>
+    <td>1</td>
+    <td>
+      Enter email, full name, weight and height : 
+<pre lang=json>
+{
+  "email": string,
+  "fullName": string,
+  "weight": number,
+  "height": number
+}
+</pre>
+      Example : 
+<pre lang=json>
+{
+  "email": "jean.paul@email.com",
+  "fullName": "Jean Paul",
+  "weight": 77.1,
+  "height": 183
+}
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>2</td>
+    <td>
+      Validate email does not already exist
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3</td>
+    <td>
+      Respond newly created account id as a location header.
+    </td>
+  </tr>
 </table>
