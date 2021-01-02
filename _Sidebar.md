@@ -6,4 +6,6 @@
 
 [Personas and stories](Personas-and-stories)
 
-[Use-cases](Use-cases)
+Use-cases
+
+ - [User creation](Use-cases-:-User-creation)
