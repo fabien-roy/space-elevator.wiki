@@ -1,6 +1,6 @@
 # Personas and stories
 
-Please refer to the functionalities as stories and personas are their continuation.
+Please refer to the [functionalities](Functionalities) as stories and personas are their continuation.
 
 ## Personas
 
