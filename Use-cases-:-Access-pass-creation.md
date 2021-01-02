@@ -516,4 +516,80 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
 
 ## Access passes listing
 
-TODO
+<table>
+  <tr>
+    <th colspan=3>Access passes listing</th>
+  <tr>
+    <td>Description</td>
+    <td colspan=2>A user wants to list their access passes</td>
+  </tr>
+  <tr>
+    <td>Actors</td>
+    <td colspan=2>Elevator users</td>
+  </tr>
+  <tr>
+    <td>Pre-condition</td>
+    <td colspan=2>The account must be created</td>
+  </tr>
+  <tr>
+    <td>Post-condition</td>
+    <td colspan=2></td>
+  </tr>
+  <tr>
+    <th>Main Scenarios</th>
+    <th>Serial No</th>
+    <th>Steps</th>
+  <tr>
+  <tr>
+    <td>Actors/Users</td>
+    <td>1</td>
+    <td>Enter account ID</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>2</td>
+    <td>
+      Respond access passes for given account ID
+<pre lang=json>
+[
+  {
+    "code": string
+    "periodType": string,
+    "dates": array of strings (optional),
+    "week": integer (optional),
+    "month": string (optional),
+    "year": integer (optional)
+  }
+]
+</pre>
+      Example : 
+<pre lang=json>
+[
+  {
+    "code": "PASS-123456",
+    "periodType": "oneTimeUse"
+  },
+  {
+    "code": "PASS-234567",
+    "periodType": "month",
+    "month": "january",
+    "year": 2022
+  }
+]
+</pre>
+    </td>
+  </tr>
+  <tr>
+    <td>Extensions</td>
+    <td>1a</td>
+    <td>
+      Non existent account ID. The following is returned : 
+<pre lang=json>
+{
+  "error": "ACCOUNT_NOT_FOUND",
+  "description": "Account with ID {{accountId}} not found"
+}
+</pre>
+    </td>
+  </tr>
+</table>
