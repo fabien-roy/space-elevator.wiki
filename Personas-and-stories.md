@@ -31,6 +31,8 @@ Bob wants to create a user. They enter the following information :
  - Height in centimers
  - Weight in kilograms
 
+Bob wants to receive an email confirming their user creation.
+
 ### Adventure 2 : Access pass creation
 
 #### Story 1 : One-time use access pass creation
@@ -39,7 +41,7 @@ Bob wants to buy a one-time use access pass. This pass allows Bob to enter and l
 
  - Specify this is a one-time use access pass
 
-Bob then expects to receive an access pass code, which will be used to access the elevator. This action creates a bill to Bob.
+Bob then expects to receive an access pass code, which will be used to access the elevator. This action creates a bill to Bob. Bob wants to receive an email confirming their bill creation.
 
 #### Story 2 : Periodic access pass creation for a single date
 
@@ -47,7 +49,7 @@ Bob wants to buy a periodic access pass for a single date. This pass allows Bob 
 
  - Date for access pass
 
-Bob then expects to receive an access pass code, which will be used to access the elevator. This action creates a bill to Bob.
+Bob then expects to receive an access pass code, which will be used to access the elevator. This action creates a bill to Bob. Bob wants to receive an email confirming their bill creation.
 
 #### Story 3 : Periodic access pass creation for many dates
 
@@ -55,7 +57,7 @@ Bob wants to buy a periodic access pass for a many dates. This pass allows Bob t
 
  - Dates for access pass
 
-Bob then expects to receive an access pass code, which will be used to access the elevator. This action creates a bill to Bob.
+Bob then expects to receive an access pass code, which will be used to access the elevator. This action creates a bill to Bob. Bob wants to receive an email confirming their bill creation.
 
 #### Story 4 : Periodic access pass creation for a week
 
@@ -63,7 +65,7 @@ Bob wants to buy a periodic access pass for a week. This pass allows Bob to ente
 
  - Week for access pass
 
-Bob then expects to receive an access pass code, which will be used to access the elevator. This action creates a bill to Bob.
+Bob then expects to receive an access pass code, which will be used to access the elevator. This action creates a bill to Bob. Bob wants to receive an email confirming their bill creation.
 
 #### Story 5 : Periodic access pass creation for a month
 
@@ -71,7 +73,7 @@ Bob wants to buy a periodic access pass for a month. This pass allows Bob to ent
 
  - Month for access pass
 
-Bob then expects to receive an access pass code, which will be used to access the elevator. This action creates a bill to Bob.
+Bob then expects to receive an access pass code, which will be used to access the elevator. This action creates a bill to Bob. Bob wants to receive an email confirming their bill creation.
 
 #### Story 6 : Listing access passes
 
