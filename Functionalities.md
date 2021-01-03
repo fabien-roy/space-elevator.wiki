@@ -5,3 +5,4 @@
  - Transactions and bills
  - Reporting of events
  - Authentication on sensible routes
+ - Email sending at user and bill creation
