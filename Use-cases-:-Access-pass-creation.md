@@ -77,7 +77,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
 <pre lang=json>
 {
   "error": "INVALID_PERIOD_TYPE",
-  "description": "Period type must be one of : oneTimeUse, dates, week or month"
+  "description": "Period type must be one of {{availablePeriodTypes}}"
 }
 </pre>
     </td>
@@ -169,7 +169,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
 <pre lang=json>
 {
   "error": "INVALID_PERIOD_TYPE",
-  "description": "Period type must be one of : oneTimeUse, dates, week or month"
+  "description": "Period type must be one of {{availablePeriodTypes}}"
 }
 </pre>
     </td>
@@ -325,7 +325,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
 <pre lang=json>
 {
   "error": "INVALID_PERIOD_TYPE",
-  "description": "Period type must be one of : oneTimeUse, dates, week or month"
+  "description": "Period type must be one of {{availablePeriodTypes}}"
 }
 </pre>
     </td>
@@ -455,7 +455,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
 <pre lang=json>
 {
   "error": "INVALID_PERIOD_TYPE",
-  "description": "Period type must be one of : oneTimeUse, dates, week or month"
+  "description": "Period type must be one of {{availablePeriodTypes}}"
 }
 </pre>
     </td>
