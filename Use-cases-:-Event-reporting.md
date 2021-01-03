@@ -51,7 +51,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   <tr>
     <td></td>
     <td>5</td>
-    <td>Request a month as the "month" query parameter (period for data)</td>
+    <td>Request a month as the "month" query parameter (period for data) (optional)</td>
   </tr>
   <tr>
     <td></td>
@@ -306,7 +306,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   <tr>
     <td></td>
     <td>5</td>
-    <td>Request a month as the "month" query parameter (period for data)</td>
+    <td>Request a month as the "month" query parameter (period for data) (optional)</td>
   </tr>
   <tr>
     <td></td>
@@ -561,7 +561,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   <tr>
     <td></td>
     <td>5</td>
-    <td>Request a month as the "month" query parameter (period for data)</td>
+    <td>Request a month as the "month" query parameter (period for data) (optional)</td>
   </tr>
   <tr>
     <td></td>
@@ -816,7 +816,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   <tr>
     <td></td>
     <td>5</td>
-    <td>Request a month as the "month" query parameter (period for data)</td>
+    <td>Request a month as the "month" query parameter (period for data) (optional)</td>
   </tr>
   <tr>
     <td></td>
@@ -1071,7 +1071,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   <tr>
     <td></td>
     <td>5</td>
-    <td>Request a month as the "month" query parameter (period for data)</td>
+    <td>Request a month as the "month" query parameter (period for data) (optional)</td>
   </tr>
   <tr>
     <td></td>
