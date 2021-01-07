@@ -112,7 +112,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   </tr>
   <tr>
     <td></td>
-    <td>4c</td>
+    <td>4d</td>
     <td>
        User already up in the space station. The following is returned : 
 <pre lang=json>
@@ -125,7 +125,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   </tr>
   <tr>
     <td></td>
-    <td>5d</td>
+    <td>5e</td>
     <td>
        Access pass do not cover given date. The following is returned : 
 <pre lang=json>
@@ -248,7 +248,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   </tr>
   <tr>
     <td></td>
-    <td>4c</td>
+    <td>4d</td>
     <td>
        User already down on Earth. The following is returned : 
 <pre lang=json>
@@ -261,7 +261,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   </tr>
   <tr>
     <td></td>
-    <td>5d</td>
+    <td>5e</td>
     <td>
        Access pass do not cover given date. The following is returned : 
 <pre lang=json>
