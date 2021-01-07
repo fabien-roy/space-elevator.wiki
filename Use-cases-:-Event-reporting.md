@@ -244,7 +244,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   </tr>
   <tr>
     <td></td>
-    <td>7j</td>
+    <td>7k</td>
     <td>
       An invalid aggregation type is provided. The following is returned : 
 <pre lang=json>
@@ -754,7 +754,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   </tr>
   <tr>
     <td></td>
-    <td>7j</td>
+    <td>7k</td>
     <td>
       An invalid aggregation type is provided. The following is returned : 
 <pre lang=json>
@@ -1009,7 +1009,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   </tr>
   <tr>
     <td></td>
-    <td>7j</td>
+    <td>7k</td>
     <td>
       An invalid aggregation type is provided. The following is returned : 
 <pre lang=json>
@@ -1264,7 +1264,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   </tr>
   <tr>
     <td></td>
-    <td>7j</td>
+    <td>7k</td>
     <td>
       An invalid aggregation type is provided. The following is returned : 
 <pre lang=json>
