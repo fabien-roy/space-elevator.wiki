@@ -28,7 +28,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
     <th>Main Scenarios</th>
     <th>Serial No</th>
     <th>Steps</th>
-  <tr>
+  </tr>
   <tr>
     <td>Actors/Users</td>
     <td>1</td>
