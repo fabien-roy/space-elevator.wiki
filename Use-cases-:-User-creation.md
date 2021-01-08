@@ -7,6 +7,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
 <table>
   <tr>
     <th colspan=3>User creation</th>
+  </tr>
   <tr>
     <td>Description</td>
     <td colspan=2>A non-user creates a user to access the users' functionalities of the application</td>
