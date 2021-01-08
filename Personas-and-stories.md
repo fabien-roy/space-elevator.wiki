@@ -28,7 +28,7 @@ Bob wants to create a user. They enter the following information :
 
  - Email address
  - Full name
- - Height in centimers
+ - Height in centimeters
  - Weight in kilograms
 
 Bob wants to receive an email confirming their user creation.
