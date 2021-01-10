@@ -296,7 +296,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
   <tr>
     <td></td>
     <td>3</td>
-    <td>Request none, one or many of "billPaymentPresence" and "fullyPaidBillPresence" as the "dimensions" query parameter.</td>
+    <td>Request none, one or many of "reportType", "billPaymentPresence" and "fullyPaidBillPresence" as the "dimensions" query parameter.</td>
   </tr>
   <tr>
     <td></td>
