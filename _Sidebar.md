@@ -13,3 +13,7 @@ Use-cases
  - [Elevator access](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-Elevator-access)
  - [Bill payment](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-Bill-payment)
  - [Event reporting](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-Event-reporting)
+
+Useful drafts
+
+ - [Main classes diagram](Main-classes-diagram)
