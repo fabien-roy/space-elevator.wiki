@@ -1,0 +1,2 @@
+ - [My website](https://www.rocknprog.com/en/)
+ - [My YouTube channel](https://www.youtube.com/channel/UCJsy2UMYdbwEnYSnWFpsLsA)
