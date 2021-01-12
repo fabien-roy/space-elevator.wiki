@@ -1,3 +1,5 @@
+# Functionalities
+
  - User creation
  - One-time use passes
  - Period passes (single date, many dates, week or month)
