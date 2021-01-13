@@ -4,7 +4,7 @@ Here is the list of planned routes for the application. They are based on the [u
 
  - `/accounts`
    - `POST`
-     - Base on the [user creation use-case](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-User-creation#user-creation)
+     - Based on the [user creation use-case](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-User-creation#user-creation)
      - Creates an account and a user for the application
      - Receives user information as JSON
      - Responds 201 CREATED when successful
