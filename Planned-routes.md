@@ -30,7 +30,8 @@ Here is the list of planned routes for the application. They are based on the [u
      - Creates an account and a user for the application
      - Receives user information as JSON
      - Responds 201 CREATED when successful
-     - Responds `/accounts/:accountId` as a header location
+     - Responds 400 BAD REQUEST when received data is invalid
+     - Responds `/accounts/:accountId` as a header location when successful
    - `/:accountId`
      - `/accessPasses`
        - **`POST`**
@@ -39,10 +40,13 @@ Here is the list of planned routes for the application. They are based on the [u
          - Creates a bill for buying an access pass and adds it to the access pass
          - Receives access pass information as JSON
          - Responds 201 CREATED when successful
-         - Responds `/accounts/:accountId/accessPasses/:accessPassCode` as a header location
+         - Responds 400 BAD REQUEST when received data is invalid
+         - Responds 404 BAD REQUEST when account ID is non existent
+         - Responds `/accounts/:accountId/accessPasses/:accessPassCode` as a header location when successful
        - **`GET`**
          - Based on the [access passes listing use-case](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-Access-pass-creation#access-passes-listing)
          - Responds 200 OK when successful
+         - Responds 404 BAD REQUEST when account ID is non existent
          - Responds the list of access passes owned by the user as JSON 
        - `/:accessPassCode`
          - `/use`
