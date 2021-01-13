@@ -13,7 +13,11 @@ Here is the list of planned routes for the application. They are based on the [u
      - `/accessPasses`
        - **`POST`**
          - Based on the [access pass creation use-cases](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-Access-pass-creation)
-         - TODO
+         - Creates an access pass and adds it the user
+         - Creates a bill for buying an access pass and adds it to the access pass
+         - Receives access pass information as JSON
+         - Responds 201 CREATED when successful
+         - Responds `/accounts/:accountId/accessPasses/:accessPassCode` has a header location
        - **`GET`**
          - Based on the [access passes listing use-case](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-Access-pass-creation#access-passes-listing)
          - TODO
