@@ -33,10 +33,10 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
     <td>Actors/Users</td>
     <td>1</td>
     <td>
-      Enter email, full name, weight and height : 
+      Enter email address, full name, weight and height : 
 <pre lang=json>
 {
-  "email": string,
+  "emailAddress": string,
   "fullName": string,
   "weight": number,
   "height": number
@@ -45,7 +45,7 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
       Example : 
 <pre lang=json>
 {
-  "email": "jean.paul@email.com",
+  "emailAddress": "jean.paul@email.com",
   "fullName": "Jean Paul",
   "weight": 77.1,
   "height": 183
@@ -70,8 +70,8 @@ Please refer to the [stories](Personas-and-stories) as use-cases are their conti
       Missing or invalid email format. The following is returned : 
 <pre lang=json>
 {
-  "error": "INVALID_EMAIL_FORMAT",
-  "description": "Email must be of a valid format, such as email@domain.com"
+  "error": "INVALID_EMAIL_ADDRESS_FORMAT",
+  "description": "Email address must be of a valid format, such as email@domain.com"
 }
 </pre>
     </td>
