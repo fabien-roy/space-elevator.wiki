@@ -11,14 +11,17 @@ Here is the list of planned routes for the application. They are based on the [u
      - `/accessPasses`
        - **`POST`**
        - **`GET`**
-       - `/:accessPassCode`
-         - `/use`
-           - **`POST`**
      - `/bills`
        - **`GET`**
        - `/:billNumber`
          - `/pay`
            - **`POST`**
+ - `/elevatorAccess`
+   - `/:accessPassCode`
+     - `/goUp`
+       - **`POST`**
+     - `/goDown`
+       - **`POST`**
  - `/reports`
    - **`GET`**
 
@@ -41,18 +44,13 @@ Here is the list of planned routes for the application. They are based on the [u
          - Receives access pass information as JSON
          - Responds 201 CREATED when successful
          - Responds 400 BAD REQUEST when received data is invalid
-         - Responds 404 BAD REQUEST when account ID is non existent
+         - Responds 404 NOT FOUND when account ID is non existent
          - Responds `/accounts/:accountId/accessPasses/:accessPassCode` as a header location when successful
        - **`GET`**
          - Based on the [access passes listing use-case](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-Access-pass-creation#access-passes-listing)
          - Responds 200 OK when successful
-         - Responds 404 BAD REQUEST when account ID is non existent
+         - Responds 404 NOT FOUND when account ID is non existent
          - Responds the list of access passes owned by the user as JSON 
-       - `/:accessPassCode`
-         - `/use`
-           - **`POST`**
-             - Based on the [elevator access use-cases](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-Elevator-access)
-             - TODO
      - `/bills`
        - **`GET`**
          - TODO
@@ -60,6 +58,18 @@ Here is the list of planned routes for the application. They are based on the [u
          - `/pay`
            - **`POST`**
              - TODO
+ - `/elevatorAccess`
+   - `/:accessPassCode`
+     - `/goUp`
+       - **`POST`
+         - Based on the [elevator access use-case to go up](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-Elevator-access#going-up)
+         - Receives date as JSON
+         - Responds 200 OK when successful
+         - Responds 403 FORBIDDEN when access pass do not cover given date or user is already up in the station
+         - Responds 404 NOT FOUND when account ID or access pass code is non existent
+     - `/goDown`
+       - **`POST`**
+         - TODO
  - `/reports`
    - **`GET`**
      - TODO
