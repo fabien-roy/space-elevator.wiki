@@ -61,7 +61,7 @@ Here is the list of planned routes for the application. They are based on the [u
  - `/elevatorAccess`
    - `/:accessPassCode`
      - `/goUp`
-       - **`POST`
+       - **`POST`**
          - Based on the [elevator access use-case to go up](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-Elevator-access#going-up)
          - Receives date as JSON
          - Responds 200 OK when successful
