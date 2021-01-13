@@ -51,6 +51,7 @@ Here is the list of planned routes for the application. They are based on the [u
        - `/:accessPassCode`
          - `/use`
            - **`POST`**
+             - Based on the [elevator access use-cases](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-Elevator-access)
              - TODO
      - `/bills`
        - **`GET`**
