@@ -60,7 +60,12 @@ Here is the list of planned routes for the application. They are based on the [u
        - `/:billNumber`
          - `/pay`
            - **`POST`**
-             - TODO
+             - Based on the [bill payment use-case](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-Bill-payment#paying-a-bill)
+             - Receives amount to pay as JSON
+             - Responds 200 OK when successful
+             - Responds 400 if given amount to pay is invalid
+             - Responds 404 NOT FOUND when account ID or bill number is non existent
+             - Responds updated bill as JSON
  - `/elevatorAccess`
    - `/:accessPassCode`
      - `/goUp`
@@ -68,6 +73,7 @@ Here is the list of planned routes for the application. They are based on the [u
          - Based on the [elevator access use-case to go up](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-Elevator-access#going-up)
          - Receives date as JSON
          - Responds 200 OK when successful
+         - Responds 400 if given date is invalid
          - Responds 403 FORBIDDEN when access pass do not cover given date or user is already up in the station
          - Responds 404 NOT FOUND when access pass code is non existent
      - `/goDown`
@@ -75,6 +81,7 @@ Here is the list of planned routes for the application. They are based on the [u
          - Based on the [elevator access use-case to go down](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-Elevator-access#going-down)
          - Receives date as JSON
          - Responds 200 OK when successful
+         - Responds 400 if given date is invalid
          - Responds 403 FORBIDDEN when access pass do not cover given date or user is already up down on Earth
          - Responds 404 NOT FOUND when access pass code is non existent
  - `/reports`
