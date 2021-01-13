@@ -66,10 +66,14 @@ Here is the list of planned routes for the application. They are based on the [u
          - Receives date as JSON
          - Responds 200 OK when successful
          - Responds 403 FORBIDDEN when access pass do not cover given date or user is already up in the station
-         - Responds 404 NOT FOUND when account ID or access pass code is non existent
+         - Responds 404 NOT FOUND when access pass code is non existent
      - `/goDown`
        - **`POST`**
-         - TODO
+         - Based on the [elevator access use-case to go down](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-Elevator-access#going-down)
+         - Receives date as JSON
+         - Responds 200 OK when successful
+         - Responds 403 FORBIDDEN when access pass do not cover given date or user is already up down on Earth
+         - Responds 404 NOT FOUND when access pass code is non existent
  - `/reports`
    - **`GET`**
      - TODO
