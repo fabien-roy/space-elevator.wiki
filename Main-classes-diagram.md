@@ -6,8 +6,8 @@ These diagrams were made using diagrams.net.
 
 ## Classes diagram
 
-![Classes diagram](https://i.imgur.com/24E4kES.png)]
+![Classes diagram](https://i.imgur.com/24E4kES.png)
 
 ## Packages diagram
 
-![Packages diagram](https://i.imgur.com/MyaF1J5.png)]
+![Packages diagram](https://i.imgur.com/MyaF1J5.png)
