@@ -53,7 +53,10 @@ Here is the list of planned routes for the application. They are based on the [u
          - Responds the list of access passes owned by the user as JSON 
      - `/bills`
        - **`GET`**
-         - TODO
+         - Based on the [bills listing use-case](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-Bill-payment#bills-listing)
+         - Responds 200 OK when successful
+         - Responds 404 NOT FOUND when account ID is non existent
+         - Responds the list of bills owned by the user as JSON 
        - `/:billNumber`
          - `/pay`
            - **`POST`**
