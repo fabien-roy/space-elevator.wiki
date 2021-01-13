@@ -86,4 +86,11 @@ Here is the list of planned routes for the application. They are based on the [u
          - Responds 404 NOT FOUND when access pass code is non existent
  - `/reports`
    - **`GET`**
-     - TODO
+     - Based on the [event reporting use-cases](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-Event-reporting)
+     - Requires authentication
+     - Receives metrics, year and scope as obligatory query parameters
+     - Receives dimensions, month and aggregations as optional query parameters
+     - Responds 200 OK when successful
+     - Responds 400 BAD REQUEST when one or many received query parameters are invalid or missing
+     - Responds 401 UNAUTHORIZED when authentication is incorrect
+     - Responds list of report periods as JSON
