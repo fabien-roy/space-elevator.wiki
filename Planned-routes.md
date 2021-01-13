@@ -15,6 +15,7 @@ Here is the list of planned routes for the application. They are based on the [u
          - Based on the [access pass creation use-cases](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-Access-pass-creation)
          - TODO
        - **`GET`**
+         - Based on the [access passes listing use-case](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-Access-pass-creation#access-passes-listing)
          - TODO
        - `/:accessPassCode`
          - `/use`
