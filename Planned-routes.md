@@ -2,6 +2,28 @@
 
 Here is the list of planned routes for the application. They are based on the [use-cases](Use-cases) and the [main classes diagram](Main-classes-diagram)
 
+## Simplified version
+
+
+ - `/accounts`
+   - **`POST`**
+   - `/:accountId`
+     - `/accessPasses`
+       - **`POST`**
+       - **`GET`**
+       - `/:accessPassCode`
+         - `/use`
+           - **`POST`**
+     - `/bills`
+       - **`GET`**
+       - `/:billNumber`
+         - `/pay`
+           - **`POST`**
+ - `/reports`
+   - **`GET`**
+
+## Full version
+
  - `/accounts`
    - **`POST`**
      - Based on the [user creation use-case](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-User-creation#user-creation)
