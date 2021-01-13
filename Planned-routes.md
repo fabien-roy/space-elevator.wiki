@@ -12,6 +12,7 @@ Here is the list of planned routes for the application. They are based on the [u
    - `/:accountId`
      - `/accessPasses`
        - **`POST`**
+         - Based on the [access pass creation use-cases](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-Access-pass-creation)
          - TODO
        - **`GET`**
          - TODO
