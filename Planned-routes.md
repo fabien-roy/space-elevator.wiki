@@ -30,7 +30,7 @@ Here is the list of planned routes for the application. They are based on the [u
      - Creates an account and a user for the application
      - Receives user information as JSON
      - Responds 201 CREATED when successful
-     - Responds `/accounts/:accountId` has a header location
+     - Responds `/accounts/:accountId` as a header location
    - `/:accountId`
      - `/accessPasses`
        - **`POST`**
@@ -39,10 +39,11 @@ Here is the list of planned routes for the application. They are based on the [u
          - Creates a bill for buying an access pass and adds it to the access pass
          - Receives access pass information as JSON
          - Responds 201 CREATED when successful
-         - Responds `/accounts/:accountId/accessPasses/:accessPassCode` has a header location
+         - Responds `/accounts/:accountId/accessPasses/:accessPassCode` as a header location
        - **`GET`**
          - Based on the [access passes listing use-case](https://github.com/ExiledNarwal28/space-elevator/wiki/Use-cases-:-Access-pass-creation#access-passes-listing)
-         - TODO
+         - Responds 200 OK when successful
+         - Responds the list of access passes owned by the user as JSON 
        - `/:accessPassCode`
          - `/use`
            - **`POST`**
