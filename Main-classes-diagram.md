@@ -2,7 +2,7 @@
 
 Here are two diagrams, representing the main classes of the application domain. This draft was made to establish the basic links between each concepts in the most DDD way possible.
 
-These diagrams were made using diagrams.net.
+These diagrams were made using [diagrams.net](https://diagrams.net).
 
 ## Classes diagram
 
