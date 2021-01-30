@@ -1,4 +1,4 @@
-# Use-cases : User creation
+# Use cases : User creation
 
 Please refer to the [stories](Personas-and-stories) as use-cases are their continuation.
 
