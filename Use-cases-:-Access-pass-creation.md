@@ -1,4 +1,4 @@
-# Use-cases : Access pass creation
+# Use cases : Access pass creation
 
 Please refer to the [stories](Personas-and-stories) as use-cases are their continuation.
 
