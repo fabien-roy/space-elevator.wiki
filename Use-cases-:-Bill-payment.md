@@ -1,4 +1,4 @@
-# Use-cases : Bill payment
+# Use cases : Bill payment
 
 Please refer to the [stories](Personas-and-stories) as use-cases are their continuation.
 
