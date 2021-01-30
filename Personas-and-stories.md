@@ -20,7 +20,7 @@ Please refer to the [functionalities](Functionalities) as stories and personas a
 
 ## Stories
 
-### Adventure 1 : User creation
+### Ȩpic 1 : User creation
 
 #### Story 1 : User creation
 
@@ -33,7 +33,7 @@ Bob wants to create a user. They enter the following information :
 
 Bob wants to receive an email confirming their user creation.
 
-### Adventure 2 : Access pass creation
+### Epic 2 : Access pass creation
 
 #### Story 1 : One-time use access pass creation
 
@@ -79,7 +79,7 @@ Bob then expects to receive an access pass code, which will be used to access th
 
 Bob wants to know which access passe they own. Access passes that are not available anymore must be at the end. Other access passes must be ordered by date (earliest not-passed date for many dates and start date for week and month).
 
-### Adventure 3 : Elevator access
+### Epic 3 : Elevator access
 
 #### Story 1 : Going up
 
@@ -93,7 +93,7 @@ Bob wants to use their access pass to descend. They enter only the access pass c
 
 Of course, Bob can only descend if they are up in the station.
 
-### Adventure 4 : Bill payment
+### Epic 4 : Bill payment
 
 #### Story 1 : Paying a bill
 
@@ -103,7 +103,7 @@ Bob wants (?) to pay their bill. To do so, they only enter the bill number. They
 
 Bob wants to list their bills. Bills must be ordered by date. Paid bills are placed at the bottom.
 
-### Adventure 5 : Event reporting
+### Epic 5 : Event reporting
 
 Annie wants to report events happening in the app. For this, they want to use a scope-period-metric-dimension style reporting.
 
