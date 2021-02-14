@@ -34,6 +34,7 @@ Here is the list of planned routes for the application. They are based on the [u
      - Receives user information as JSON
      - Responds 201 CREATED when successful
      - Responds 400 BAD REQUEST when received data is invalid
+     - Responds 409 BAD CONFLICT when received data is invalid
      - Responds `/accounts/:accountId` as a header location when successful
    - `/:accountId`
      - `/accessPasses`
