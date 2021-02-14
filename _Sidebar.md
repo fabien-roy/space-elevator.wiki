@@ -18,3 +18,4 @@
 
  - [Main classes diagram](Main-classes-diagram)
  - [Planned routes](Planned-routes)
+ - [Hexagonal architecture](Hexagonal-architecture)
